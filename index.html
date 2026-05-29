@@ -611,7 +611,7 @@
           </div>`
         ).join('');
 
-        if (config.showTableMap && results.length > 1) {
+        if (config.showTableMap && results.length >= 1) {
           container.querySelectorAll('.result-item').forEach(item => {
             item.addEventListener('click', () => {
               container.querySelectorAll('.result-item.active').forEach(el => el.classList.remove('active'));
