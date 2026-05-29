@@ -6,6 +6,9 @@
     {
       "number": "HT",
       "label": "Head Table",
+      "airport": "JFK",
+      "city": "New York City",
+      "description": "The only exception is New York City, which we get to call home alongside our friends.",
       "guests": [
         "James Despotoulis",
         "John Gartland",
@@ -18,6 +21,9 @@
     {
       "number": "1",
       "label": "Table 1",
+      "airport": "GIG",
+      "city": "Rio de Janeiro, Brazil",
+      "description": "We visited Rio de Janeiro, Brazil with our best men to celebrate New Year's Eve and ring in 2024!",
       "guests": [
         "Kyra Bryan",
         "Conor Cosgrove",
@@ -32,6 +38,9 @@
     {
       "number": "2",
       "label": "Table 2",
+      "airport": "MXP",
+      "city": "Lake Como and Milan, Italy",
+      "description": "We visited Lake Como and Milan, Italy in spring 2023.",
       "guests": [
         "Katherine Pierson",
         "Elizabeth Todero",
@@ -48,6 +57,9 @@
     {
       "number": "3",
       "label": "Table 3",
+      "airport": "CTA",
+      "city": "Sicily, Italy",
+      "description": "We visited Sicily in fall 2025 on a family trip with Teddy and Kyra to celebrate Michele's birthday!",
       "guests": [
         "Regina Cheever",
         "Frank Connor",
@@ -64,6 +76,9 @@
     {
       "number": "4",
       "label": "Table 4",
+      "airport": "CDG",
+      "city": "Paris",
+      "description": "We visited Paris in 2021 for our first international trip together and again in 2024 for the Summer Olympics!",
       "guests": [
         "Brianna D'Adamo",
         "Dan D'Adamo",
@@ -80,6 +95,9 @@
     {
       "number": "5",
       "label": "Table 5",
+      "airport": "HNL",
+      "city": "Oahu, Hawaii",
+      "description": "We visited Oahu, Hawaii on a Mania family trip in 2025 with Jake, Niki, Susan, and Joe!",
       "guests": [
         "Michelle Hueston",
         "Ciera Lopez",
@@ -94,6 +112,9 @@
     {
       "number": "6",
       "label": "Table 6",
+      "airport": "SLC",
+      "city": "Park City, Utah",
+      "description": "We visited Park City, Utah in 2022 with Bill & JP and again in 2024 for Gay Ski Week!",
       "guests": [
         "William Gartland",
         "Walter Hamilton",
@@ -107,6 +128,9 @@
     {
       "number": "7",
       "label": "Table 7",
+      "airport": "MEX",
+      "city": "Mexico City",
+      "description": "We visited Mexico City with friends in fall 2023!",
       "guests": [
         "Stephanie Dunham",
         "Samsara Durvasula",
@@ -123,6 +147,9 @@
     {
       "number": "8",
       "label": "Table 8",
+      "airport": "IBZ",
+      "city": "Ibiza, Spain",
+      "description": "We visited Ibiza, Spain in summer 2024 before meeting friends in Paris for the Olympics!",
       "guests": [
         "Kieran Anderson",
         "Jacob Gideon",
@@ -138,6 +165,9 @@
     {
       "number": "9",
       "label": "Table 9",
+      "airport": "AMS",
+      "city": "Amsterdam",
+      "description": "We visited Amsterdam in summer 2024 with Jack's mom to see Taylor Swift's 'The Eras Tour'!",
       "guests": [
         "Joe Altenau",
         "Christian Angelo",
@@ -154,6 +184,9 @@
     {
       "number": "10",
       "label": "Table 10",
+      "airport": "LHR",
+      "city": "London",
+      "description": "We visited London twice, most recently as a last minute weekend getaway in summer 2025!",
       "guests": [
         "Holly Friend",
         "Warren Friend",
@@ -169,6 +202,9 @@
     {
       "number": "11",
       "label": "Table 11",
+      "airport": "BKK",
+      "city": "Bangkok and Koh Samui, Thailand",
+      "description": "We visited Bangkok and Koh Samui, Thailand to celebrate New Year's Eve 2025 and our bachelor party!",
       "guests": [
         "Chris Alvarado",
         "Megan Alvarado",
@@ -184,6 +220,9 @@
     {
       "number": "12",
       "label": "Table 12",
+      "airport": "SIN",
+      "city": "Singapore",
+      "description": "We visited Singapore in spring 2026 on the way to our friends' wedding in Vietnam!",
       "guests": [
         "Scott Dyer",
         "Taylor Frazier",

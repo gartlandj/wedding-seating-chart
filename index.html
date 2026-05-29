@@ -327,11 +327,32 @@
 
     .table-detail-title {
       font-family: 'Cormorant Garamond', 'Georgia', serif;
-      font-size: 1rem;
+      font-size: 1.6rem;
       font-weight: 500;
-      letter-spacing: 0.2em;
+      letter-spacing: 0.28em;
       text-transform: uppercase;
+      margin-bottom: 0.35rem;
+      text-indent: 0.28em;
+    }
+
+    .table-detail-meta {
+      font-family: 'Cormorant Garamond', 'Georgia', serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      opacity: 0.65;
       margin-bottom: 0.75rem;
+    }
+
+    .table-detail-description {
+      font-style: italic;
+      font-size: 0.8rem;
+      line-height: 1.7;
+      letter-spacing: 0.02em;
+      max-width: 30rem;
+      margin: 0 auto 1.1rem;
+      opacity: 0.85;
     }
 
     .table-detail-guests {
@@ -447,6 +468,8 @@
   <script>
     (function () {
       'use strict';
+
+      const TABLE_NAMING_INTRO = 'Each table is named after an airport code from a destination we’ve traveled to together.';
 
       let guestIndex = [];
       let tables = [];
@@ -707,9 +730,12 @@
         if (!table) return;
         const searchedSet = new Set(searchedNames.map(n => n.toLowerCase()));
         const detail = document.getElementById('table-detail');
+        const metaParts = [table.airport, table.city].filter(Boolean);
         detail.innerHTML =
           `<div class="table-detail">
             <h3 class="table-detail-title">${escapeHtml(table.label)}</h3>
+            ${metaParts.length ? `<p class="table-detail-meta">${escapeHtml(metaParts.join(' · '))}</p>` : ''}
+            ${table.description ? `<p class="table-detail-description">${escapeHtml(TABLE_NAMING_INTRO + ' ' + table.description)}</p>` : ''}
             <ul class="table-detail-guests">
               ${table.guests.map(g =>
                 `<li class="table-detail-guest${searchedSet.has(g.toLowerCase()) ? ' is-searched' : ''}">${escapeHtml(g)}</li>`
